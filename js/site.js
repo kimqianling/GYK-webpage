@@ -1,66 +1,28 @@
-"use strict";
+const menuButton = document.querySelector(".menu-toggle");
+const primaryNav = document.querySelector(".primary-nav");
 
-$(document).ready(function () {
-	/* Video Lightbox */
-	if (!!$.prototype.simpleLightboxVideo) {
-		$('.video').simpleLightboxVideo();
-	}
+if (menuButton && primaryNav) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!isOpen));
+    primaryNav.classList.toggle("is-open", !isOpen);
+  });
 
-	/*ScrollUp*/
-	if (!!$.prototype.scrollUp) {
-		$.scrollUp();
-	}
+  primaryNav.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      menuButton.setAttribute("aria-expanded", "false");
+      primaryNav.classList.remove("is-open");
+    }
+  });
+}
 
-	/*Responsive Navigation*/
-	$("#nav-mobile").html($("#nav-main").html());
-	$("#nav-trigger span").on("click",function() {
-		if ($("nav#nav-mobile ul").hasClass("expanded")) {
-			$("nav#nav-mobile ul.expanded").removeClass("expanded").slideUp(250);
-			$(this).removeClass("open");
-		} else {
-			$("nav#nav-mobile ul").addClass("expanded").slideDown(250);
-			$(this).addClass("open");
-		}
-	});
-
-	$("#nav-mobile").html($("#nav-main").html());
-	$("#nav-mobile ul a").on("click",function() {
-		if ($("nav#nav-mobile ul").hasClass("expanded")) {
-			$("nav#nav-mobile ul.expanded").removeClass("expanded").slideUp(250);
-			$("#nav-trigger span").removeClass("open");
-		}
-	});
-
-	/* Sticky Navigation */
-	if (!!$.prototype.stickyNavbar) {
-		$('#header').stickyNavbar();
-	}
-
-	$('#content').waypoint(function (direction) {
-		if (direction === 'down') {
-			$('#header').addClass('nav-solid fadeInDown');
-		}
-		else {
-			$('#header').removeClass('nav-solid fadeInDown');
-		}
-	});
+document.querySelectorAll("[data-current-year]").forEach((element) => {
+  element.textContent = String(new Date().getFullYear());
 });
 
-
-/* Preloader and animations */
-$(window).load(function () { // makes sure the whole site is loaded
-	$('#status').fadeOut(); // will first fade out the loading animation
-	$('#preloader').delay(350).fadeOut('slow'); // will fade out the white DIV that covers the website.
-	$('body').delay(350).css({'overflow-y': 'visible'});
-
-	/* WOW Elements */
-	if (typeof WOW == 'function') {
-		new WOW().init();
-	}
-
-	/* Parallax Effects */
-	if (!!$.prototype.enllax) {
-		$(window).enllax();
-	}
-
+const portraitSwitch = document.querySelector(".portrait-switch");
+portraitSwitch?.addEventListener("click", (event) => {
+  if (event.detail && event.pointerType !== "touch" && matchMedia("(hover: hover)").matches) return;
+  const pressed = portraitSwitch.getAttribute("aria-pressed") === "true";
+  portraitSwitch.setAttribute("aria-pressed", String(!pressed));
 });

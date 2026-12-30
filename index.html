@@ -1,280 +1,89 @@
-<!DOCTYPE html>
-<html>
-<head lang="en">
-    <meta charset="UTF-8">
-
-    <!--Page Title-->
-    <title>Geonyoung Kim</title>
-
-    <!--Meta Keywords and Description-->
-    <meta name="keywords" content="">
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
-
-    <!--Favicon-->
-    <link rel="shortcut icon" href="images/favicon.ico" title="Favicon"/>
-
-    <!-- Main CSS Files -->
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- Namari Color CSS -->
-    <link rel="stylesheet" href="css/namari-color.css">
-
-    <!--Icon Fonts - Font Awesome Icons-->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-
-    <!-- Animate CSS-->
-    <link href="css/animate.css" rel="stylesheet" type="text/css">
-
-    <!--Google Webfonts-->
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Geonyoung Kim is a heritage studies researcher at the University of Cambridge.">
+  <title>Geonyoung Kim — Heritage Studies</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
 </head>
 <body>
-
-<!-- Preloader -->
-<div id="preloader">
-    <div id="status" class="la-ball-triangle-path">
-        <div></div>
-        <div></div>
-        <div></div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Geonyoung Kim, home"><img src="images/logo.svg" width="60" height="48" alt=""></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">About</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="blog.html">Blog</a>
+      <a href="assets/Geonyoung%20Kim_CV.pdf">CV</a>
+    </nav>
+    <div class="social-links" aria-label="Contact links">
+      <a href="https://uk.linkedin.com/in/geonyoung-kim" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.3H2V22h3.2V8.3ZM3.6 6.6a1.9 1.9 0 1 0 0-3.8 1.9 1.9 0 0 0 0 3.8ZM22 13.9c0-4.1-2.2-6-5.1-6a4.4 4.4 0 0 0-4 2.2V8.3H9.7V22h3.2v-6.8c0-1.8.3-3.6 2.6-3.6 2.2 0 2.2 2.1 2.2 3.7V22H22v-8.1Z"/></svg>
+      </a>
+      <a href="mailto:gyk20@cam.ac.uk" aria-label="Email Geonyoung Kim" title="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 8.2L20.3 7H3.7l8.3 6.2ZM3 17h18V9.1l-9 6.7-9-6.7V17Z"/></svg>
+      </a>
     </div>
-</div>
-<!--End of Preloader-->
+  </header>
 
-<div class="page-border" data-wow-duration="0.7s" data-wow-delay="0.2s">
-    <div class="top-border wow fadeInDown animated" style="visibility: visible; animation-name: fadeInDown;"></div>
-    <div class="right-border wow fadeInRight animated" style="visibility: visible; animation-name: fadeInRight;"></div>
-    <div class="bottom-border wow fadeInUp animated" style="visibility: visible; animation-name: fadeInUp;"></div>
-    <div class="left-border wow fadeInLeft animated" style="visibility: visible; animation-name: fadeInLeft;"></div>
-</div>
+  <main>
+    <section class="about-hero page-wrap" aria-labelledby="intro-title">
+      <div class="about-copy">
+        <p class="eyebrow">Heritage studies · University of Cambridge</p>
+        <h1 id="intro-title">Geonyoung<br>Kim</h1>
+        <p class="native-names"><span lang="ko">김건영</span> <span lang="zh-Hant">金虔伶</span></p>
+        <p class="role-line">PhD in Heritage Studies<br>Postdoctoral Researcher at the Cambridge Heritage Research Centre</p>
+        <p class="intro-text">I study how museums and heritage places negotiate dissonant pasts. My work brings together conflict heritage, visual analysis and the ways societies make sense of the present through what they do with the past.</p>
+        <a class="text-link" href="research.html">Explore my research <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="portrait-frame">
+        <span class="welcome-bubble">welcome to my webpage!</span>
+        <button class="portrait-switch" type="button" aria-label="Switch between landmarks and my story" aria-describedby="portrait-story" aria-pressed="false">
+          <img class="landmarks" src="images/landmarks.svg" alt="Hangzhou’s Three Pools Mirroring the Moon, Beijing’s Temple of Heaven, an excavation trowel, Seoul’s King Sejong statue, London’s Big Ben, a museum, Cambridge’s King’s College Chapel, a doctoral cap and a janggu drum">
+          <svg class="portrait-story" viewBox="0 0 480 480" id="portrait-story">
+            <rect x="26" y="26" width="428" height="428" stroke="currentColor" stroke-width="1.3" fill="none"/>
+            <text x="97" y="92" transform="rotate(-10 97 104)">I grew up in<tspan class="emphasis" x="97" dy="25"> Hangzhou.</tspan></text>
+            <text x="232" y="54" transform="rotate(-6 232 66)">I studied in<tspan class="emphasis" x="232" dy="25"> Beijing,</tspan></text>
+            <text class="emphasis" x="398" y="95" transform="rotate(7 398 95)">Seoul,</text>
+            <text class="emphasis" x="406" y="246" transform="rotate(5 406 246)">London</text>
+            <text x="340" y="293" transform="rotate(-11 340 306)">and<tspan class="emphasis" x="340" dy="26"> Cambridge.</tspan></text>
+            <text x="328" y="130" transform="rotate(-7 328 165)">I was trained as<tspan x="328" dy="22"> an archaeologist,</tspan><tspan x="328" dy="22"> now I do</tspan><tspan class="emphasis" x="328" dy="26"> heritage studies.</tspan></text>
+            <text x="291" y="404" transform="rotate(-15 291 416)">I play<tspan x="291" dy="23"> Samulnori.</tspan></text>
+            <text x="386" y="360" transform="rotate(6 386 373)">Call me<tspan class="emphasis" x="386" dy="26"> Dr. Kim!</tspan></text>
+          </svg>
+        </button>
+        <svg class="portrait" viewBox="0 0 582 545" role="img" aria-label="Geonyoung Kim">
+          <clipPath id="silhouette">
+            <path d="M106 438Q130 389 164 385L188 375 160 364Q193 352 193 317C198 261 219 179 251 149Q276 123 311 126Q357 125 382 191C402 237 448 319 426 350Q418 362 383 377L356 370Q395 382 412 431L436 480A244 244 0 0 1 106 438Z"/>
+          </clipPath>
+          <image href="images/banner-images/background_3.jpg" width="582" height="545" clip-path="url(#silhouette)"/>
+        </svg>
+      </figure>
+      <div class="hero-index" aria-hidden="true">01 / ABOUT</div>
+    </section>
 
-<div id="wrapper">
+    <section class="about-details page-wrap">
+      <div class="section-kicker"><span>01</span><span>A little about my work</span></div>
+      <div class="about-details-copy">
+        <h2>Memory politics &amp;<br>heritage interpretations</h2>
+        <p>My research asks how exhibitions, collections and heritage sites shape the ways people negotiate, visualise and reconstruct the past they sometimes disagree with each other.</p>
+      </div>
+      <div class="interest-list" aria-label="Research areas">
+        <a href="research.html#korean-war"><span>01</span>Korean War heritage<em>↗</em></a>
+        <a href="research.html#korean-collections"><span>02</span>Korean collections in Europe<em>↗</em></a>
+        <a href="research.html#chinas-colonial-heritage"><span>03</span>China’s colonial heritage<em>↗</em></a>
+      </div>
+    </section>
+  </main>
 
-    <header id="banner" class="scrollto clearfix" data-enllax-ratio=".5">
-        <div id="header" class="nav-collapse">
-            <div class="row clearfix">
-                <div class="col-1">
-
-                    <!--Logo-->
-                    <div id="logo">
-
-                        <!--Logo that is shown on the banner-->
-                        <img class="logoImg" src="images/logo.svg" id="banner-logo" alt="Landing Page"/>
-
-                        <!--End of Banner Logo-->
-
-                        <!--The Logo that is shown on the sticky Navigation Bar-->
-                        <img class="logoImg" src="images/logo.svg" id="navigation-logo" alt="Landing Page"/>
-                        <!--End of Navigation Logo-->
-
-                    </div>
-                    <!--End of Logo-->
-
-                    <aside>
-
-                        <!--Social Icons in Header-->
-                        <ul class="social-icons">
-                            <li>
-                                <a target="_blank" title="LinkedIn" href="https://uk.linkedin.com/in/geonyoung-kim">
-                                    <i class="fa fa-linkedin fa-1x"></i><span>LinkedIn</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a target="_blank" title="email" href="mailto:gyk20@cam.ac.uk">
-                                    <i class="fa fa-envelope fa-1x"></i><span>email</span>
-                                </a>
-                            </li>
-                        </ul>
-                        <!--End of Social Icons in Header-->
-
-                    </aside>
-
-                    <!--Main Navigation-->
-                    <nav id="nav-main">
-                        <ul>
-                            <li>
-                                <a href="#banner">Home</a>
-                            </li>
-                            <li>
-                                <a href="#about">About</a>
-                            </li>
-                            <li>
-                                <a href="#services">Publications</a>
-                            </li>
-                            <li>
-                                <a href="#gallery">Blog</a>
-                            </li>
-                           
-                            <li>
-                                <a href="#testimonials">Curriculum vitae</a>
-                            </li>
-                        </ul>
-                    </nav>
-                    <!--End of Main Navigation-->
-
-                    <div id="nav-trigger"><span></span></div>
-                    <nav id="nav-mobile"></nav>
-
-                </div>
-            </div>
-        </div><!--End of Header-->
-
-        <!--Banner Content-->
-        <div id="banner-content" class="row clearfix">
-
-            <div class="col-38">
-
-                <div class="section-heading">
-                    <h1>Geonyoung Kim </h1>
-                    <span>    My first name is pronounced /gʌn-jʌŋ/ </span>
-                
-                    <h2> <br> PhD in Heritage Studies, <br> <span style="white-space: nowrap;">Postdoctoral Researcher at University of Cambridge</span></h2>
-                    <h2> Conflict Heritage, Museum Studies, Visual Analysis</h2>
-                </div>
-
-                <!--Call to Action-->
-                <!-- <a href="#" class="button">START CREATING TODAY</a> -->
-                <!--End Call to Action-->
-
-            </div>
-
-        </div><!--End of Row-->
-    </header>
-
-    <!--Main Content Area-->
-    <main id="content">
-
-        <!--Introduction-->
-        <section id="about" class="introduction scrollto">
-
-            <div class="row clearfix">
-
-                <div class="col-1-3">
-                    <div class="section-heading">
-                        <h2 class="section-title"> My journey to heritage studies</h2>
-                        <p class="section-subtitle">
-                            <ul class="fontmyJour"> 
-                                <li>BA in Archaeology, Peking University (2017)<br>Thesis: A Study on Han Dynasty Mortuary Model Pig Sties and Latrines</li>
-                             
-                             <br>
-                             <li>Field Archaeologist (2018-2020) <br> Excavations and post-excavation research at bronze age and Joseon Dynasty settlements, burial sites in South Korea</li>
-                             <br>  
-                             <li> MA in Public Archaeology (distiction), UCL (2021) <br> Thesis: Examining the rhetoric of representation of Korean culture in European museums- Case studies: Musée Guimet and Volkenkunde Museum</li> 
-                                <br>
-                            <li>PhD Candidate in Heritage Studies (10. 2021 - present) <br>  Thesis title: The Role of Museums in the Practice of Reconciliation: the Case of South Korea  </li>
-                        
-                        <br> My PhD thesis explores the role of museums in the process of reconciliation. <br>I am using exhibitions on the Korean War in South Korea as case studies to study the impact of museums on how the present society negotiates its relationship with the conflicting past.
-                    <br> I use visual analysis methods (textual analysis, image analysis, object analysis) to explore the narrative construction and visual communications in museums.</p>
-                      
-                            </ul>
-                     </div>
-                </div>
-            </div>
-
-
-        </section>
-        <!--End of Introduction-->
-
-
-        <!--Content Section-->
-        <div id="services" class="scrollto clearfix">
-
-            <div class="row no-padding-bottom clearfix">
-                <h2>Publications</h2>
-    <ul class="publication-list">
-        <li class="publication-item">
-            <div class="publication-title">Kim, G. (2024). ‘Museum representation of the Korean War and their role in the practice of reconciliation’, NEPCAP Policy Brief, 1, pp. 10–12.</div>
-            <div class="publication-abstract">A policy brief on museum representations of the Korean War in South Korea</div>
-            <a target="_blank" href="https://www.academia.edu/126400911/Museum_representation_of_the_Korean_War_and_their_role_in_the_practice_of_reconciliation" class="publication-link">Read Full Study <span class="arrow">&#8594;</span></a>
-        </li>
-        <li class="publication-item">
-            <div class="publication-title">Kim, G. and Lyu, J. (2024). ‘Cambridge Asia’s Archaeology and Heritage Group Hosts Its First Graduate Roundtable’, Cambridge Heritage Research Centre Bulletin, 19th November 2024, pp.9-11.</div>
-            <div class="publication-abstract"> An event brief on the first graduate roundtable organised by the Cambridge Asia's Archaeology and Heritage Group on challenges and opportunities in conducting fieldwork in Asia</div>
-            <a target="_blank" href="https://www.academia.edu/126503563/Cambridge_Asia_s_Archaeology_and_Heritage_Group_Hosts_Its_First_Graduate_Roundtable" class="publication-link">Read Full Study <span class="arrow">&#8594;</span></a>
-        </li>
-        <li class="publication-item">
-            <div class="publication-title">Kim, G. (2024). ‘AAHG (Asia’s Archaeology and Heritage Group) hosts first event’, Cambridge Heritage Research Centre Bulletin, 5th March 2024, pp.3-4.</div>
-            <div class="publication-abstract"> A brief on the first seminar organised by the Cambridge Asia's Archaeology and Heritage Group</div>
-            <a target="_blank" href="https://www.academia.edu/126503659/Asia_s_Archaeology_and_Heritage_Group_hosts_first_event" class="publication-link">Read Full Study <span class="arrow">&#8594;</span></a>
-        </li>
-        <li class="publication-item">
-            <div class="publication-title">Robbeets, M. et al. (2022). “Triangulation Reduces the Polygon of Error for the History of Transeurasian.” BioRxiv, 2010–22.</div>
-            <div class="publication-abstract"> </div>
-            <a target="_blank" href="https://www.biorxiv.org/content/10.1101/2022.10.05.510045v1" class="publication-link">Read Full Study <span class="arrow">&#8594;</span></a>
-        </li>
-        <li class="publication-item">
-            <div class="publication-title">Robbeets, M. et al. (2021). ‘Triangulation supports agricultural spread of the Transeurasian languages’, Nature, 599, pp. 616-621.</div>
-            <div class="publication-abstract"> </div>
-            <a target="_blank" href="https://doi.org/10.1038/s41586-021-04108-8" class="publication-link">Read Full Study <span class="arrow">&#8594;</span></a>
-        </li>
-        <li class="publication-item">
-            <div class="publication-title">Tourigny, E. et al. (2020). ‘Global post-medieval/historical archaeology: what’s happening around the world 2020?’, Post-Medieval Archaeology, 54(3), pp. 371–382. </div>
-            <div class="publication-abstract"> A paper on post-medieval archaeological practices in South Korea</div>
-            <a target="_blank" href="https://doi.org/10.1080/00794236.2020.1812899" class="publication-link">Read Full Study <span class="arrow">&#8594;</span></a>
-        </li>
-        <li class="publication-item">
-            <div class="publication-title">
-                Kim, G. ‘Examining the Impact of South Korea’s Involvement in North Korea’s Archaeological Site Management: The Case of Inter-Korea Joint Excavation at the Manwoldae Site’, Asia-Pacific Journal: Japan Focus (in review)</div>
-            <div class="publication-abstract"> </div>
-        </li>
-    </ul>
-
-            </div>
-
-
-        </div>
-        <!--End of Content Section-->
-
-
-        <!--Gallery-->
-        <aside id="gallery" class="row text-center scrollto clearfix">
-            <h2 class="minor-heading">Blog</h2>
-
-                <a href="https://brunch.co.kr/@haoxuesheng/17" data-featherlight="image" class="col-3 blogImage wow fadeIn"
-                   data-wow-delay="0.1s"><img src="https://t1.daumcdn.net/thumb/R1280x0.fjpg/?fname=http://t1.daumcdn.net/brunch/service/user/dN2j/image/uwUnGHYd3qMobN-2a81soM_GWhA.HEIC" alt="Landing Page"/></a>
-                <a href="https://brunch.co.kr/@haoxuesheng/18" data-featherlight="image" class="col-3 blogImage wow fadeIn"
-                   data-wow-delay="0.3s"><img src="https://img1.daumcdn.net/thumb/R1280x0.fjpg/?fname=http://t1.daumcdn.net/brunch/service/user/dN2j/image/N-OgG9tL8xDD2-52ERxHkn1ZIuo.JPG" alt="Landing Page"/></a>
-                <a href="https://brunch.co.kr/@haoxuesheng/16" data-featherlight="image" class="col-3 wow blogImage fadeIn"
-                   data-wow-delay="0.5s"><img src="http://img1.daumcdn.net/thumb/R1280x0/?fname=http://t1.daumcdn.net/brunch/service/user/dN2j/image/i4AkS4h7kmqvGNqzPf4zAfIiDRc.png" alt="Landing Page"/></a>
-                <a href="https://brunch.co.kr/@haoxuesheng/15" data-featherlight="image" class="col-3 wow blogImage fadeIn"
-                   data-wow-delay="1.1s"><img src="https://t1.daumcdn.net/thumb/R1280x0/?fname=http://t1.daumcdn.net/brunch/service/user/dN2j/image/gTEpKFKs8OiUpvYc47HyJC-uZzQ.png" alt="Landing Page"/></a>
-                <a href="https://brunch.co.kr/@haoxuesheng/14" data-featherlight="image" class="col-3 wow blogImage fadeIn"
-                   data-wow-delay="0.9s"><img src="http://img1.daumcdn.net/thumb/R1280x0.fjpg/?fname=http://t1.daumcdn.net/brunch/service/user/dN2j/image/lfowLfvBsPMi014whewA0zFgybE.JPG" alt="Landing Page"/></a>
-                <a href="https://brunch.co.kr/@haoxuesheng/5" data-featherlight="image" class="col-3 wow blogImage fadeIn"
-                   data-wow-delay="0.7s"><img src="https://t1.daumcdn.net/thumb/R1280x0.fpng/?fname=http://t1.daumcdn.net/brunch/service/user/dN2j/image/aAixeJKXFfNkSFP5pFwui2AGmHY.png" alt="Landing Page"/></a>
-
-        </aside>
-        <!--End of Gallery-->
-
-
-
-        <!--Testimonials-->
-        <aside id="testimonials" class="row scrollto text-center" data-enllax-ratio=".2">
-            <h2 class="minor-heading">Curriculum vitae</h2>
-            <embed class="cv" src="./assets/Geonyoung Kim_CV.pdf"/>
-            </aside>
-            <!--End of Testimonials-->
-
-            </main>
-            <!--End Main Content Area-->
-
-            </div>
-
-            <!-- Include JavaScript resources -->
-            <script src="js/jquery.1.8.3.min.js"></script>
-            <script src="js/wow.min.js"></script>
-            <script src="js/featherlight.min.js"></script>
-            <script src="js/featherlight.gallery.min.js"></script>
-            <script src="js/jquery.enllax.min.js"></script>
-            <script src="js/jquery.scrollUp.min.js"></script>
-            <script src="js/jquery.easing.min.js"></script>
-            <script src="js/jquery.stickyNavbar.min.js"></script>
-            <script src="js/jquery.waypoints.min.js"></script>
-            <script src="js/images-loaded.min.js"></script>
-            <script src="js/lightbox.min.js"></script>
-            <script src="js/site.js"></script>
-
-
-            </body>
-
-            </html>
+  <footer class="site-footer page-wrap">
+    <span>Geonyoung Kim · Heritage Studies</span>
+    <a href="mailto:gyk20@cam.ac.uk">Get in touch ↗</a>
+    <span>© <span data-current-year></span></span>
+  </footer>
+</body>
+</html>
