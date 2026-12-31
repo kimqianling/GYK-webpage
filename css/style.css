@@ -146,8 +146,8 @@ h1, h2, h3, p, figure { margin-top: 0; }
 
 .intro-text { max-width: 480px; margin-bottom: 26px; color: var(--muted); font-size: 16px; }
 .text-link { display: inline-flex; gap: 13px; align-items: center; padding-bottom: 6px; border-bottom: 1px solid var(--ink); font-size: 13px; font-weight: 800; text-decoration: none; }
-.text-link span { font-size: 19px; transition: transform .2s ease; }
-.text-link:hover span { transform: translate(3px, -3px); }
+.text-link svg { transition: transform .2s ease; }
+.text-link:hover svg { transform: translate(3px, -3px); }
 
 .portrait-frame { position: relative; width: min(100%, 480px); justify-self: end; margin: 0; aspect-ratio: 1; }
 .portrait-switch {
@@ -193,8 +193,8 @@ h1, h2, h3, p, figure { margin-top: 0; }
 .interest-list { border-top: 1px solid var(--line); }
 .interest-list a { display: grid; grid-template-columns: 32px 1fr 20px; gap: 8px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 750; text-decoration: none; }
 .interest-list a span { font-size: 10px; font-weight: 500; }
-.interest-list a em { font-size: 17px; font-style: normal; text-align: right; }
-.interest-list a:hover em { transform: translate(3px, -3px); }
+.interest-list a svg { justify-self: end; }
+.interest-list a:hover svg { transform: translate(3px, -3px); }
 
 .inner-page { min-height: calc(100vh - 160px); padding-block: 88px 100px; }
 .page-heading { max-width: 860px; margin-bottom: 64px; }
@@ -296,8 +296,6 @@ h1, h2, h3, p, figure { margin-top: 0; }
   .about-hero h1 { font-size: clamp(68px, 19vw, 100px); }
   .role-line { font-size: 18px; }
   .intro-text { max-width: 520px; }
-  .about-hero .text-link span, .interest-list a em { display: none; }
-  .interest-list a { grid-template-columns: 32px 1fr; }
   .portrait-frame { width: min(82%, 400px); justify-self: center; }
   .welcome-bubble { top: -30px; font-size: 11px; padding: 8px 10px; }
   .hero-index { bottom: 18px; }
