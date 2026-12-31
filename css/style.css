@@ -190,7 +190,7 @@ h1, h2, h3, p, figure { margin-top: 0; }
 .about-details-copy { container-type: inline-size; }
 .about-details-copy h2 { margin-bottom: 16px; font-size: min(9.4cqi, 40px); font-weight: 800; letter-spacing: -.06em; line-height: 1.04; }
 .about-details-copy p { max-width: 450px; margin-bottom: 0; color: var(--muted); font-size: 14px; }
-.interest-list { border-top: 1px solid var(--ink); }
+.interest-list { border-top: 1px solid var(--line); }
 .interest-list a { display: grid; grid-template-columns: 32px 1fr 20px; gap: 8px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 750; text-decoration: none; }
 .interest-list a span { font-size: 10px; font-weight: 500; }
 .interest-list a em { font-size: 17px; font-style: normal; text-align: right; }
@@ -203,8 +203,8 @@ h1, h2, h3, p, figure { margin-top: 0; }
 .page-deck { max-width: 610px; margin: 0; color: var(--muted); font-size: clamp(17px, 1.8vw, 22px); line-height: 1.45; }
 
 .research-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(40px, 8vw, 120px); align-items: start; }
-.research-index { position: sticky; top: 110px; display: grid; gap: 0; border-top: 1px solid var(--ink); }
-.research-index p { margin: 0; padding: 13px 0 10px; font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.research-index { position: sticky; top: 110px; display: grid; gap: 0; }
+.research-index p { margin: 0; padding: 13px 0 10px; font-size: 14px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
 .research-index a { display: grid; grid-template-columns: 28px 1fr; gap: 5px; align-items: start; padding: 13px 0; border-top: 1px solid var(--line); font-size: 12px; font-weight: 700; line-height: 1.35; text-decoration: none; }
 .research-index a span { font-size: 10px; font-weight: 500; }
 .research-index a:hover { padding-left: 5px; }
