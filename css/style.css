@@ -296,6 +296,8 @@ h1, h2, h3, p, figure { margin-top: 0; }
   .about-hero h1 { font-size: clamp(68px, 19vw, 100px); }
   .role-line { font-size: 18px; }
   .intro-text { max-width: 520px; }
+  .about-hero .text-link span, .interest-list a em { display: none; }
+  .interest-list a { grid-template-columns: 32px 1fr; }
   .portrait-frame { width: min(82%, 400px); justify-self: center; }
   .welcome-bubble { top: -30px; font-size: 11px; padding: 8px 10px; }
   .hero-index { bottom: 18px; }
